@@ -1,1 +1,1 @@
-# init_repoistory
+# init_repository
